@@ -1,0 +1,129 @@
+Job Title: Machine Learning Engineer
+
+We are seeking a Machine Learning Engineer to design, build, and deploy predictive models at scale.
+The ideal candidate has strong Python skills, experience with TensorFlow or PyTorch, and a solid
+foundation in statistics and data preprocessing.
+
+Required Skills:
+- Python, SQL, Pandas, NumPy
+- Machine Learning, Deep Learning, Scikit-Learn
+- TensorFlow or PyTorch
+- AWS or Azure cloud platforms
+- Docker, Kubernetes, Git
+- REST API development with FastAPI or Flask
+
+Responsibilities:
+- Train and evaluate ML models for production use cases
+- Build data pipelines and feature engineering workflows
+- Collaborate with product and engineering teams
+- Monitor model performance and retrain when needed
+- Document experiments and communicate results to stakeholders
+
+Preferred Qualifications:
+- Experience with NLP or Computer Vision
+- MLOps and CI/CD experience
+- Bachelor's or Master's degree in Computer Science or related field
+
+---
+Job Title: Data Analyst
+
+We are looking for a Data Analyst to transform business data into actionable insights.
+You will work with SQL, Excel, and visualization tools to support decision-making across teams.
+
+Required Skills:
+- SQL, Excel, Pandas
+- Data Analysis, Data Visualization
+- Power BI or Tableau
+- Statistics
+- Communication and Problem Solving
+
+Responsibilities:
+- Query and clean datasets from multiple sources
+- Build dashboards and recurring reports
+- Identify trends and recommend business improvements
+- Partner with stakeholders to define KPIs
+- Present findings to non-technical audiences
+
+Preferred Qualifications:
+- Python for automation
+- Experience with ETL workflows
+- Agile/Scrum project experience
+
+---
+Job Title: Full Stack Developer
+
+Join our engineering team to build scalable web applications used by thousands of customers daily.
+We value clean code, automated testing, and collaborative development practices.
+
+Required Skills:
+- JavaScript, TypeScript, React
+- Node.js, REST API
+- HTML, CSS
+- PostgreSQL or MongoDB
+- Git, Docker
+- Agile, Scrum
+
+Responsibilities:
+- Develop responsive frontend interfaces
+- Build and maintain backend services and APIs
+- Write unit and integration tests
+- Participate in code reviews and sprint planning
+- Optimize application performance and reliability
+
+Preferred Qualifications:
+- AWS or Google Cloud deployment experience
+- Redis caching
+- CI/CD with Jenkins or GitHub Actions
+
+---
+Job Title: Cloud DevOps Engineer
+
+We need a Cloud DevOps Engineer to automate infrastructure, improve deployment pipelines,
+and ensure high availability for our production systems.
+
+Required Skills:
+- AWS, Azure, or Google Cloud
+- Docker, Kubernetes
+- Linux, Terraform
+- CI/CD, Jenkins, GitHub Actions
+- Ansible
+- Monitoring and incident response
+
+Responsibilities:
+- Design and maintain cloud infrastructure as code
+- Build and optimize CI/CD pipelines
+- Manage container orchestration and scaling
+- Implement security best practices
+- Support development teams with deployment tooling
+
+Preferred Qualifications:
+- Python or Go scripting experience
+- Experience with PostgreSQL and Redis
+- Project Management skills
+
+---
+Job Title: AI / NLP Engineer
+
+Our AI team is building next-generation language products. We are hiring an NLP Engineer
+with hands-on experience in modern LLM workflows and production NLP systems.
+
+Required Skills:
+- Python, Pandas, NumPy
+- Natural Language Processing, NLP
+- Machine Learning, Deep Learning
+- TensorFlow, PyTorch, Hugging Face
+- Scikit-Learn
+- REST API, FastAPI
+- Git, Docker
+
+Responsibilities:
+- Develop and fine-tune NLP models for text classification and generation
+- Build evaluation pipelines and benchmark model quality
+- Integrate models into production APIs
+- Preprocess large text corpora efficiently
+- Research and prototype new AI capabilities
+
+Preferred Qualifications:
+- Generative AI and LLM experience
+- AWS or GCP deployment
+- Computer Vision knowledge
